@@ -14,6 +14,20 @@ entries:
   dotnet-eshop:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-11-29T13:24:57.764461323+02:00"
+    description: Aspire Helm Chart
+    digest: 5b69c0c0e962631baa572bd0d0afbfa50d538358b4f7d21be765ce428ab8804d
+    keywords:
+    - aspire
+    - kubernetes
+    kubeVersion: '>= 1.18.0-0'
+    name: dotnet-eshop
+    type: application
+    urls:
+    - dotnet-eshop-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-05-12T12:15:14.876073527+03:00"
     description: Aspire Helm Chart
     digest: 74732b22b462fc2e77aeb562a5a9c14e46c3df42c4650ebd8f973e3595ca8510
@@ -99,4 +113,4 @@ entries:
     urls:
     - kubernetes-database-scaler-0.1.0.tgz
     version: 0.1.0
-generated: "2026-05-12T12:15:14.860759896+03:00"
+generated: "2026-11-29T13:24:57.762694333+02:00"
